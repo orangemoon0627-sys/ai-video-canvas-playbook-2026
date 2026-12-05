@@ -1,0 +1,46 @@
+{
+  "fx_cny_per_usd": 7.25,
+  "model_rates": {
+    "seedance_2_0_mini_480p_cny_per_sec": 0.15,
+    "seedance_2_5_720p_cny_per_sec": 1.29,
+    "seedream_4_5_cny_per_image": 0.2875,
+    "seedream_5_0_pro_cny_per_image": 0.69,
+    "minimax_speech_2_8_turbo_cny_per_1k_chars": 1.0,
+    "minimax_speech_2_8_hd_cny_per_1k_chars": 1.5
+  },
+  "scenarios": [
+    {
+      "id": "15s-feed-ad",
+      "name": "15s Ecommerce / Social Feed Ad (9:16)",
+      "duration_sec": 15,
+      "episodes": 1,
+      "draft_usd": 0.49,
+      "final_usd": 2.85,
+      "ref_images_usd": 0.16,
+      "audio_usd": 0.02,
+      "prompt_box_per_sec_usd": 0.18
+    },
+    {
+      "id": "30s-brand-tvc",
+      "name": "30s Brand TVC Commercial (16:9)",
+      "duration_sec": 30,
+      "episodes": 1,
+      "draft_usd": 1.08,
+      "final_usd": 5.82,
+      "ref_images_usd": 0.43,
+      "audio_usd": 0.05,
+      "prompt_box_per_sec_usd": 0.18
+    },
+    {
+      "id": "60s-short-drama",
+      "name": "60s Short Drama / Comic Episode (9:16)",
+      "duration_sec": 60,
+      "episodes": 1,
+      "draft_usd": 2.05,
+      "final_usd": 11.45,
+      "ref_images_usd": 0.67,
+      "audio_usd": 0.10,
+      "prompt_box_per_sec_usd": 0.18
+    }
+  ]
+}
