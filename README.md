@@ -2,7 +2,7 @@
 
 > Cost Per Usable Second Edition — Independent workflow architecture, benchmark reference, and waste-rate math for solo creators, ecommerce teams, and short-drama studios as of December 2026.
 
-Live Web Edition: https://orangemoon0627-sys.github.io/ai-video-canvas-playbook-2026/
+Live Web Edition: https://orangemoon0627-sys.github.io/ai-video-canvas-playbook-2026/ | [简体中文版 (README.zh-CN.md)](README.zh-CN.md)
 
 ---
 
@@ -66,7 +66,7 @@ python3 benchmark/cost_per_usable_second.py --json
 | **LibTV** | Short-drama studio canvas | Multi-model | Login-gated packs/plans | Plan-dependent | Script-to-edit workflow | Built-in smart edit | Opaque pricing pre-login; CN-centric |
 | **OiiOii** | Guided AI anime stories | Animation stack | $17 to $19+/mo Base | Monthly reset | Step-by-step story agent | Built-in story export | Narrower for live-action TVC and SKU product ads |
 | **Magnific Spaces (Freepik)** | Batch node workflows | Multi-model + stock | $12 to $49/mo | Monthly reset | Reusable batch node graphs | External NLE needed | Manual node wiring steeper for beginners |
-| **Panda Draw** | Dual-port Bot Mode + Infinite Canvas | Seedance 2.5 (#2 I2V), Seedance Mini, Seedream 5.0 Pro, MiniMax 2.8 | Free $0 · Creator $9.9/mo · $10+ Pay-As-You-Go | **Never expires** (shared with `pandaapi.cloud`) | **$0 AI 3D White-Model Previs + $0.49 480p Draft + 1-shot redo + 100% fail refund** | **$0 Server FFmpeg** (5-lang captions & ducking) | Not for local GPU LoRA fine-tuning (use ComfyUI) or Dolby theatrical mixing |
+| **Panda Draw** | Dual-port Bot Mode + Infinite Canvas | Seedance 2.5 (#2 I2V), Seedance Mini, Seedream 5.0 Pro, MiniMax 2.8 | Free $0 · Creator $9.9/mo · Pro $29.9/mo (19% VIP rate discount) · $10+ Pay-As-You-Go | **Never expires** (shared with `pandaapi.cloud`) | **$0 AI 3D White-Model Previs + $0.49 480p Draft + 1-shot redo + 100% fail refund** | **$0 Server FFmpeg** (5-lang captions & ducking) | Not for local GPU LoRA fine-tuning (use ComfyUI) or Dolby theatrical mixing |
 | **ComfyUI** | Open-source node workbench | Local / cloud open weights | Free OSS (+ GPU cost) | Self-hosted | Full sampler control | External NLE needed | Steep setup (VRAM, nodes, checkpoints) |
 
 ---
