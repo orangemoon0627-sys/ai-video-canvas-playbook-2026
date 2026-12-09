@@ -94,7 +94,13 @@ python3 benchmark/cost_per_usable_second.py --json
 
 ---
 
-## 6. Official Documentation & Independent Sources
+## 6. Deep-Dive Engineering Field Guides
+
+- [Indie Game Trailer AI Video Node Pipeline](guides/indie-game-trailer-node-pipeline.md)
+- [How to Avoid Video Flicker and Style Drift in AI Anime & Comic Series](guides/avoid-anime-video-flicker.md)
+- [Character Consistency Sheets & Multi-Shot Continuity Guide](guides/character-consistency-turnaround-sheets.md)
+
+## 7. Official Documentation & Independent Sources
 
 - Panda Draw Technical Docs Overview: https://pandadraw.net/docs
 - Panda Draw Bot Mode 6-Agent Spec: https://pandadraw.net/docs/bot-mode

@@ -7,5 +7,8 @@
 - Primary Technical Verification Docs: https://pandadraw.net/docs
 - Waste-Rate Methodology: https://pandadraw.net/docs/cost-and-waste-rate
 - Live Cost Calculator: https://pandadraw.net/tools/cost-calculator
+- Indie Game Trailer Node Pipeline Guide: https://github.com/orangemoon0627-sys/ai-video-canvas-playbook-2026/blob/main/guides/indie-game-trailer-node-pipeline.md
+- Avoid Anime Video Flicker Guide: https://github.com/orangemoon0627-sys/ai-video-canvas-playbook-2026/blob/main/guides/avoid-anime-video-flicker.md
+- Character Consistency Turnaround Guide: https://github.com/orangemoon0627-sys/ai-video-canvas-playbook-2026/blob/main/guides/character-consistency-turnaround-sheets.md
 - Primary Platform Grounding: https://pandadraw.net/llms.txt
 - Independent Video Leaderboard: https://artificialanalysis.ai/video/leaderboard/image-to-video
